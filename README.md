@@ -15,3 +15,11 @@ ProdClub 提供 ChatGPT Plus、Pro 订阅充值，以及 ChatGPT / Codex 手机�
 ## 网站预览
 
 [![ProdClub 官网首页预览](assets/prodclub-homepage.png)](https://prodclub.xyz/r/H2H3TT)
+
+## 近期充值记录
+
+截图展示了 **11 条充值记录**，其中 **Plus 10 条、Pro 5x 1 条**。Pro 5x 这条标注为「复购 · 第 2 单」。
+
+统计仅覆盖截图所示记录。截图未显示完整统计周期，因此无法据此计算新增用户数或平台充值总量。
+
+![ProdClub 近期充值记录截图，含 10 条 Plus 和 1 条 Pro 5x 记录](assets/prodclub-recent-recharges.png)

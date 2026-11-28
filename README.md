@@ -1,4 +1,4 @@
-# ProdClub｜ChatGPT 订阅充值与 AI 配套服务平台
+# ChatGPT 订阅充值
 
 ProdClub 提供 ChatGPT Plus、Pro 订阅充值，以及 ChatGPT / Codex 手机号验证等服务，支持为用户自有账号办理订阅开通。用户可在网站查看套餐、选择服务并按提示下单，支持支付宝、USDT 等付款方式。
 

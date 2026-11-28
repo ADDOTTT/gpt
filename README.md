@@ -1,23 +1,39 @@
 # ChatGPT 订阅充值
 
-ProdClub 提供 ChatGPT Plus、Pro 订阅充值，以及 ChatGPT / Codex 手机号验证等服务，支持为用户自有账号办理订阅开通。用户可在网站查看套餐、选择服务并按提示下单，支持支付宝、USDT 等付款方式。
+ChatGPT Plus / Pro 订阅充值，24 小时自助下单。
 
-具体服务内容、价格、办理要求及售后规则，以网站实际展示为准。
+## 套餐价格
 
-**官网入口：[https://prodclub.xyz/r/H2H3TT](https://prodclub.xyz/r/H2H3TT)**
+| 套餐 | 价格（元） |
+| --- | ---: |
+| Plus | 128 |
+| Pro 5x | 688 |
+| Pro 20x | 1199 |
+| Pro 50x | 3600 |
 
-## 操作演示
+## 充值自助网站
 
-[打开官网观看 41 秒购买流程演示](https://prodclub.xyz/r/H2H3TT)
+**24 小时营业：** https://prodclub.ai/r/ZA76FR
 
-进入首页后点击「看看怎么买」，可按章节查看选报价、下单、付款和开通流程。
+请复制上方完整链接，粘贴到浏览器地址栏打开。下单或分享给朋友时，也请使用这条原链接，以便自动携带优惠码。
+
+**优惠码永久有效。** 直接打开网站域名无法享受该链接的优惠价，只能按原价购买。
+
+## 订阅保障与售后
+
+- 30 天质保订阅，使用正规 Visa / 万事达卡充值。
+- 已付款但未兑换，或不想充值了，可随时申请退款。
+- 订阅掉了，可扣除已使用天数后退款。
+
+## 发票说明
+
+支持开具普通发票，开票需额外支付 5% 税点，开票项目为技术服务费。
 
 ## 网站预览
 
-[![ProdClub 官网首页预览](assets/prodclub-homepage.png)](https://prodclub.xyz/r/H2H3TT)
+[![ProdClub 网站预览](assets/prodclub-homepage.png)](https://prodclub.ai/r/ZA76FR)
 
-## 充值帮助
+## 客服联系
 
-遇到充值问题，可以在 QQ 搜索群号 **1128124707**，或扫描下方二维码加入「GPT交流群」。
-
-<img src="assets/recharge-help-qq.jpg" alt="充值帮助 QQ 群 1128124707 入群二维码" width="360">
+- 微信客服：**tuffycn**
+- QQ 客服：**1412323041**

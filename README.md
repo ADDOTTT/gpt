@@ -13,7 +13,7 @@ ChatGPT Plus / Pro 订阅充值，24 小时自助下单。
 
 ## 充值自助网站
 
-**24 小时营业：** https://prodclub.ai/r/N6FBT5
+**24 小时营业：** https://prodclub.ai/r/ZA76FR
 
 请复制上方完整链接，粘贴到浏览器地址栏打开。下单或分享给朋友时，也请使用这条原链接，以便自动携带优惠码。
 
@@ -74,11 +74,11 @@ ChatGPT Plus / Pro 订阅充值，24 小时自助下单。
 
 ## 网站预览
 
-[![ProdClub 网站预览](assets/prodclub-homepage.jpg "上传预览图")](https://prodclub.ai/r/N6FBT5)
+[![ProdClub 网站预览](assets/prodclub-homepage.jpg "上传预览图")](https://prodclub.ai/r/ZA76FR)
 
 ## 客服联系
 
-- 微信客服：**prodclub001**
+- 微信客服：**tuffycn**
 - QQ 客服：**1412323041**
 
 ## QQ 交流 & 售后 & 福利群
